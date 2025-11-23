@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolStream - The Future of Game Streaming</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="live-indicator">
+                        <span class="live-dot"></span>
+                        <span class="live-text">Live Now: Ninja</span>
+                    </div>
+                </div>
+                <div class="col-md-6 text-end">
+                    <button class="btn btn-outline-light btn-sm">Sign In</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <span class="logo-text">Sol</span>
+                        <span class="logo-accent">Stream</span>
+                    </div>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#browse">Browse</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#stream">Stream</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#tournaments">Tournaments</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#subscribe">Subscribe</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="video-background">
+            <video autoplay muted loop id="heroVideo">
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h1 class="hero-title">The Future of Game Streaming Is Here</h1>
+                        <p class="hero-subtitle">Experience next-generation streaming with 4K quality, ultra-low latency, and immersive gameplay</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary btn-lg me-3">Start Free Trial</button>
+                            <button class="btn btn-outline-light btn-lg">Watch Trailer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Streamers -->
+    <section class="featured-streamers" id="browse">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2>Featured Streamers</h2>
+                <p>Watch the best gamers live in action</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="streamer-card">
+                        <div class="streamer-image">
+                            <img src="images/streamer-ninja.jpg" alt="Ninja Streamer">
+                            <div class="live-badge">LIVE</div>
+                            <div class="viewer-count">12.5K viewers</div>
+                        </div>
+                        <div class="streamer-info">
+                            <h5>Ninja</h5>
+                            <p>Fortnite Battle Royale</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="streamer-card">
+                        <div class="streamer-image">
+                            <img src="images/streamer-pokimane.jpg" alt="Pokimane Streamer">
+                            <div class="live-badge">LIVE</div>
+                            <div class="viewer-count">8.2K viewers</div>
+                        </div>
+                        <div class="streamer-info">
+                            <h5>Pokimane</h5>
+                            <p>Just Chatting</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="streamer-card">
+                        <div class="streamer-image">
+                            <img src="images/streamer-shroud.jpg" alt="Shroud Streamer">
+                            <div class="live-badge">LIVE</div>
+                            <div class="viewer-count">15.7K viewers</div>
+                        </div>
+                        <div class="streamer-info">
+                            <h5>Shroud</h5>
+                            <p>Valorant</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="streamer-card">
+                        <div class="streamer-image">
+                            <img src="images/streamer-xqc.jpg" alt="xQc Streamer">
+                            <div class="live-badge">LIVE</div>
+                            <div class="viewer-count">6.9K viewers</div>
+                        </div>
+                        <div class="streamer-info">
+                            <h5>xQc</h5>
+                            <p>GTA V RP</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Tournaments -->
+    <section class="tournaments" id="tournaments">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2>Upcoming Tournaments</h2>
+                <p>Don't miss the biggest esports events</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="tournament-card">
+                        <div class="tournament-date">
+                            <span class="day">15</span>
+                            <span class="month">DEC</span>
+                        </div>
+                        <div class="tournament-info">
+                            <h5>Valorant Champions</h5>
+                            <p>World Championship Finals</p>
+                            <span class="prize-pool">$2,000,000 Prize Pool</span>
+                        </div>
+                        <button class="btn btn-outline-primary btn-sm">Notify Me</button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="tournament-card">
+                        <div class="tournament-date">
+                            <span class="day">22</span>
+                            <span class="month">DEC</span>
+                        </div>
+                        <div class="tournament-info">
+                            <h5>League of Legends Worlds</h5>
+                            <p>Season 14 Championship</p>
+                            <span class="prize-pool">$3,500,000 Prize Pool</span>
+                        </div>
+                        <button class="btn btn-outline-primary btn-sm">Notify Me</button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="tournament-card">
+                        <div class="tournament-date">
+                            <span class="day">05</span>
+                            <span class="month">JAN</span>
+                        </div>
+                        <div class="tournament-info">
+                            <h5>CS:GO Major</h5>
+                            <p>ESL Pro League Finals</p>
+                            <span class="prize-pool">$1,500,000 Prize Pool</span>
+                        </div>
+                        <button class="btn btn-outline-primary btn-sm">Notify Me</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Features -->
+    <section class="features" id="stream">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2>Platform Features</h2>
+                <p>Built for the ultimate streaming experience</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 text-center">
+                    <div class="feature-icon">
+                        <i class="bi bi-display-4k"></i>
+                    </div>
+                    <h4>4K Streaming</h4>
+                    <p>Crystal clear quality with support for 4K resolution at 60fps</p>
+                </div>
+                
+                <div class="col-lg-4 text-center">
+                    <div class="feature-icon">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+                    <h4>Co-Streaming</h4>
+                    <p>Stream together with friends and create collaborative content</p>
+                </div>
+                
+                <div class="col-lg-4 text-center">
+                    <div class="feature-icon">
+                        <i class="bi bi-lightning-fill"></i>
+                    </div>
+                    <h4>Ultra-Low Latency</h4>
+                    <p>Minimal delay for real-time interaction with your audience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Plans -->
+    <section class="subscription" id="subscribe">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2>Choose Your Plan</h2>
+                <p>Start streaming today with our flexible plans</p>
+            </div>
+            
+            <div class="row justify-content-center g-4">
+                <div class="col-lg-5">
+                    <div class="plan-card">
+                        <div class="plan-header">
+                            <h3>Free</h3>
+                            <div class="price">$0<span>/month</span></div>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="bi bi-check"></i> 720p streaming</li>
+                            <li><i class="bi bi-check"></i> Basic chat features</li>
+                            <li><i class="bi bi-check"></i> 2 hour stream limit</li>
+                            <li><i class="bi bi-check"></i> Community support</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100">Get Started</button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-5">
+                    <div class="plan-card featured">
+                        <div class="plan-badge">Most Popular</div>
+                        <div class="plan-header">
+                            <h3>Pro</h3>
+                            <div class="price">$9.99<span>/month</span></div>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="bi bi-check"></i> 4K streaming</li>
+                            <li><i class="bi bi-check"></i> Advanced chat features</li>
+                            <li><i class="bi bi-check"></i> Unlimited streaming</li>
+                            <li><i class="bi bi-check"></i> Priority support</li>
+                            <li><i class="bi bi-check"></i> Custom emotes</li>
+                            <li><i class="bi bi-check"></i> Analytics dashboard</li>
+                        </ul>
+                        <button class="btn btn-primary w-100">Start Pro Trial</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="logo mb-3">
+                            <span class="logo-text">Sol</span>
+                            <span class="logo-accent">Stream</span>
+                        </div>
+                        <p>The ultimate platform for gamers and streamers to connect, create, and compete.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h5>Platform</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse</a></li>
+                        <li><a href="#">Stream</a></li>
+                        <li><a href="#">Tournaments</a></li>
+                        <li><a href="#">Leaderboards</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h5>Apps</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">iOS App</a></li>
+                        <li><a href="#">Android App</a></li>
+                        <li><a href="#">Desktop App</a></li>
+                        <li><a href="#">TV App</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="bi bi-twitch"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-discord"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 SolStream. Developed by <a href="https://RiverTheme.com" target="_blank" class="developer-link">RiverTheme</a>.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
